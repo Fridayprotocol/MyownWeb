@@ -1,0 +1,9 @@
+todo-app/
+├── index.html
+├── styles/
+│   └── main.css
+├── scripts/
+│   └── main.js
+└── assets/
+    ├── images/
+    └── icons/
